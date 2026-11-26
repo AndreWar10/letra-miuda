@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+/* Identidade do protótipo: papel creme, tinta azul-marinho, marca-texto amarelo.
+   Cores fixas das camadas (RNF007): azul = importa, vermelho = risco, cinza = pode ignorar. */
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
+
+  --color-papel: #faf6ee;
+  --color-papel-escuro: #f1ead9;
+  --color-tinta: #1e2747;
+  --color-tinta-suave: #4a5170;
+  --color-marca: #ffd84d;
+  --color-marca-suave: #fff3c2;
+
+  --color-importa: #1d4ed8;
+  --color-importa-suave: #eff4ff;
+  --color-risco: #c2281f;
+  --color-risco-suave: #fdf0ef;
+  --color-ignorar: #6b7280;
+  --color-ignorar-suave: #f3f4f6;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-papel text-tinta font-sans;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-importa;
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+@layer components {
+  .btn-primario {
+    @apply btn bg-tinta text-white hover:bg-tinta/90;
+  }
+  .btn-secundario {
+    @apply btn border border-tinta/25 bg-white text-tinta hover:bg-papel-escuro;
+  }
+  .btn-perigo {
+    @apply btn bg-risco text-white hover:bg-risco/90;
+  }
+  .btn-perigo-contorno {
+    @apply btn border border-risco/50 bg-white text-risco hover:bg-risco-suave;
+  }
+  .btn-link {
+    @apply text-sm font-semibold text-importa hover:underline;
+  }
+  .campo {
+    @apply w-full rounded-xl border border-tinta/15 bg-white px-3.5 py-2.5 text-sm outline-none transition placeholder:text-tinta/35 focus:border-tinta/50 focus:ring-2 focus:ring-marca;
+  }
+  .rotulo {
+    @apply mb-1.5 block text-sm font-semibold;
+  }
+  .cartao {
+    @apply rounded-2xl border border-tinta/10 bg-white shadow-sm;
+  }
+  .marca-texto {
+    background: linear-gradient(transparent 55%, var(--color-marca) 55%, var(--color-marca) 92%, transparent 92%);
+  }
+}
