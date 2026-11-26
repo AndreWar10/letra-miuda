@@ -6,6 +6,19 @@ para o trecho original, destacado na página do documento.
 
 TCC — Fatec Franca "Dr. Thomaz Novelino", Desenvolvimento de Software Multiplataforma (2026).
 
+**Grupo Letra Miúda:** André Guerra Santos ([@AndreWar10](https://github.com/AndreWar10)) e Vinícius Vicente Avila Lima ([@ViniciusAvila1](https://github.com/ViniciusAvila1)).
+
+## Vídeo de demonstração
+
+▶️ **https://www.youtube.com/watch?v=RTm2pLsO9dc**
+
+## Documentos do PI
+
+| Documento | Arquivo |
+|---|---|
+| Documento de especificação — entrega final (Word) | [`docs/PI_Letra_Miuda_Entrega_Final.docx`](docs/PI_Letra_Miuda_Entrega_Final.docx) |
+| Documento de especificação — entrega final (PDF) | [`docs/PI_Letra_Miuda_Entrega_Final.pdf`](docs/PI_Letra_Miuda_Entrega_Final.pdf) |
+
 ## Estrutura
 
 | Pasta | O que é | Stack |
