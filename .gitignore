@@ -1,0 +1,23 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+coverage/
+
+# Segredos e dados locais
+.env
+.env.*
+!.env.example
+.pglite/
+.storage/
+.tesseract-cache/
+exemplos/
+
+# Editor e sistema
+.idea/
+.vscode/*
+!.vscode/launch.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.log
