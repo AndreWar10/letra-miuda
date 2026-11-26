@@ -1,0 +1,9 @@
+{
+  "identities": [
+    {
+      "name": "letra-dev",
+      "credentials": [{ "accessKey": "letra", "secretKey": "letra-s3-dev" }],
+      "actions": ["Admin", "Read", "Write", "List", "Tagging"]
+    }
+  ]
+}
